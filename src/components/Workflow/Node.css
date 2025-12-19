@@ -1,0 +1,83 @@
+.node {
+  position: absolute;
+  width: 200px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  cursor: move;
+  user-select: none;
+  transition: box-shadow 0.2s ease;
+}
+
+.node:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.node.dragging {
+  box-shadow: 0 8px 24px rgba(102, 126, 234, 0.3);
+  cursor: grabbing;
+}
+
+.node.connecting {
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.3);
+}
+
+.node-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px 12px 0 0;
+  color: white;
+}
+
+.node-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.delete-button {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  line-height: 1;
+  transition: all 0.2s ease;
+}
+
+.delete-button:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.1);
+}
+
+.node-body {
+  padding: 16px;
+}
+
+.node-content {
+  min-height: 40px;
+}
+
+.node-description {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+.node-ports {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}

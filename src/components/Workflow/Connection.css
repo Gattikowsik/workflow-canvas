@@ -1,0 +1,44 @@
+.connection-group {
+  pointer-events: none;
+}
+
+.connection-hitbox {
+  pointer-events: stroke;
+  cursor: pointer;
+}
+
+.connection-line {
+  pointer-events: none;
+  transition: stroke 0.2s ease;
+}
+
+.connection-group:hover .connection-line {
+  stroke: #764ba2;
+  stroke-width: 4;
+  filter: drop-shadow(0 2px 4px rgba(102, 126, 234, 0.3));
+}
+
+.connection-delete {
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  pointer-events: all;
+}
+
+.connection-group:hover .connection-delete {
+  opacity: 1;
+}
+
+.delete-circle {
+  transition: all 0.2s ease;
+}
+
+.connection-delete:hover .delete-circle {
+  fill: #fee2e2;
+  stroke-width: 3;
+  transform: scale(1.2);
+}
+
+.delete-text {
+  pointer-events: none;
+}
